@@ -9,7 +9,7 @@ Gem::Specification.new do |s|
   s.homepage    = 'https://github.com/mkon/openapi_contracts'
   s.summary     = 'Openapi schemas as API contracts'
   s.license     = 'MIT'
-  s.required_ruby_version = '>= 3.2', '< 4.1'
+  s.required_ruby_version = '>= 3.2', '< 4.2'
 
   s.files = Dir['lib/**/*', 'README.md']
 
@@ -20,7 +20,7 @@ Gem::Specification.new do |s|
 
   s.add_development_dependency 'json_spec', '~> 1.1.5'
   s.add_development_dependency 'rspec', '~> 3.13.0'
-  s.add_development_dependency 'rubocop', '1.72.1'
+  s.add_development_dependency 'rubocop', '1.93.0'
   s.add_development_dependency 'rubocop-rspec', '3.7.0'
   s.add_development_dependency 'simplecov', '~> 0.22.0'
   s.metadata['rubygems_mfa_required'] = 'true'

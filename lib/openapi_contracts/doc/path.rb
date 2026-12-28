@@ -25,7 +25,7 @@ module OpenapiContracts
 
     def path_regexp
       @path_regexp ||= begin
-        re = /\{([^\}]+)\}/
+        re = /\{([^}]+)\}/
         @path.gsub(re) { |placeholder|
           placeholder.match(re) { |m| "(?<#{m[1]}>[^/]*)" }
         }.then { |str| Regexp.new("^#{str}$") }
